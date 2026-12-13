@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My Portfolio</title>
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Syne:wght@600;800&display=swap" rel="stylesheet">
+
+<!-- Styles -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="glow"></div>
+
+<nav>
+  <b id="lg"></b>
+  <button id="mb" aria-label="Menu" aria-expanded="false">☰</button>
+  <ul id="nv"></ul>
+</nav>
+
+<main>
+
+  <!-- HOME (with interactive ID card) -->
+  <section id="home">
+    <svg class="rt" viewBox="0 0 1000 700" preserveAspectRatio="none" aria-hidden="true">
+      <path id="rp" d="M-20 600 C180 380 300 680 500 470 S800 200 1020 130" fill="none" stroke="#7FD6FF" stroke-width="1.5" opacity=".5"/>
+      <circle r="6" fill="#FFC46B">
+        <animateMotion dur="9s" repeatCount="indefinite"><mpath href="#rp"/></animateMotion>
+      </circle>
+    </svg>
+
+    <div class="hero">
+      <div class="hl">
+        <small id="tg"></small>
+        <h1 id="nm" aria-label=""></h1>
+        <div class="rot"><div id="rw"></div></div>
+        <div class="btns">
+          <a class="btn" href="#trip">See my tour</a>
+          <a class="btn g" href="#pictures">Browse pictures</a>
+          <a class="btn g" href="#journals">Read journals</a>
+        </div>
+      </div>
+
+      <!-- Interactive ID card -->
+      <div class="idw">
+        <div class="sw">
+          <div class="lan"></div>
+          <div class="id" id="id" role="button" tabindex="0" aria-pressed="false" aria-label="Student ID card. Press to flip it and see my information.">
+            <div class="idi" id="idi"></div>
+          </div>
+        </div>
+        <p class="idh" id="idh">Tap the ID to flip it</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT ME -->
+  <section class="s" id="about">
+    <div class="w ab rv">
+      <div class="me art" id="me"></div>
+      <div>
+        <h2 class="h2" id="ah" style="font-size:clamp(30px,4.6vw,56px)"></h2>
+        <p id="ap"></p>
+        <div class="cn" id="cn"></div>
+        <div class="chips" id="ch"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATIONAL TOUR + CERTIFICATE -->
+  <section class="s" id="trip" style="background:linear-gradient(var(--bg),var(--navy) 50%,var(--bg))">
+    <div class="w">
+      <h2 class="h2 rv">Educational tour</h2>
+      <p class="sub rv">Your boarding pass for the trip. Tilt it, then open the certificate.</p>
+      <div class="tw rv"><div class="tk" id="tk"></div></div>
+      <div class="tt rv" id="tt"></div>
+    </div>
+  </section>
+
+  <!-- PICTURES -->
+  <section class="s" id="pictures">
+    <div class="w">
+      <h2 class="h2 rv">Pictures</h2>
+      <p class="sub rv">Drag the film strip or use the arrows. Tap any frame to enlarge.</p>
+    </div>
+    <div class="w">
+      <div class="film" id="fm"></div>
+      <div class="ct">
+        <button id="fl" aria-label="Scroll left">←</button>
+        <button id="fr2" aria-label="Scroll right">→</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNALS -->
+  <section class="s" id="journals" style="background:linear-gradient(var(--bg),var(--navy) 50%,var(--bg))">
+    <div class="w">
+      <h2 class="h2 rv">Journals</h2>
+      <p class="sub rv">Open an entry to read the page.</p>
+      <div class="jl" id="jl"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <q>Every destination leaves a story.</q>
+  <div id="so"></div>
+  <p id="cp"></p>
+</footer>
+
+<!-- LIGHTBOX (photos and certificate) -->
+<div id="lb">
+  <button class="ic x" id="lx" aria-label="Close">✕</button>
+  <div class="stg">
+    <button class="ic" id="pv" aria-label="Previous">‹</button>
+    <div id="ls"></div>
+    <button class="ic" id="nx" aria-label="Next">›</button>
+  </div>
+  <div class="zb" id="zb" hidden>
+    <button class="ic" id="zo">Zoom out</button>
+    <button class="ic" id="zi">Zoom in</button>
+  </div>
+  <div id="cap"></div>
+</div>
+
+<!-- Behavior -->
+<script src="script.js" defer></script>
+</body>
+</html>
