@@ -29,7 +29,7 @@ code:"Ralph Mitchell Badayos",
 highlights:["We visited the PLDT VITRO and learned about their services.","Explored Jairosoft, INC. and learned about software developement.","Visited the Davao Central 911 and learned how they handle emergy situations.", "Learned about public safety and security at the PSSO"],
 learned:"I learned how technology is used in different industries, especially in data centers, software development, and emergency response systems. I also learned how important teamwork, innovation, and technology are in providing services and keeping the community safe.",
 reflection:"This educational tour was a meaningful and enjoyable experience for me. I was able to discover new things, gain knowlegde, and see how different companies use technology in their daily operations. It also helped me appreciate the impportance of my IT course and inspired me to improve my skills for my future career. Overall, it was a great opportunity to learn beyond the classroom and create memories with my classmates."},
-cert:{img:"meow.jpeg",
+cert:{img:"Certificate.jpeg",
 desc:"Awarded for completing the educational tour."},
 pics:[
   ["PLDT VITRO, INC.", 212, "j.jpeg"],
