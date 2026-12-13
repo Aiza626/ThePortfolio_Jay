@@ -323,3 +323,6 @@ footer{border-top:1px solid var(--ln);padding:60px 5vw 34px;text-align:center;ba
 }img[src*="Certificate.jpeg"] { width: 100% !important; height: auto !important; aspect-ratio: auto !important; object-fit: contain !important; }
 
 :has(> img[src*='Certificate.jpeg']) { height: auto !important; max-height: none !important; aspect-ratio: auto !important; }
+
+.cert,.mini{background-size:contain!important;background-position:center!important;background-repeat:no-repeat!important;background-color:#fff!important}
+.cert{width:min(100%,720px,85vh)!important;outline:0!important}
