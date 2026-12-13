@@ -320,4 +320,4 @@ footer{border-top:1px solid var(--ln);padding:60px 5vw 34px;text-align:center;ba
     opacity: 0;
     transform: translate(calc(-50% + var(--dx, 0px)), calc(-50% + var(--dy, 0px))) scale(0.25) rotate(calc(var(--r, 0deg) + 35deg));
   }
-}
+}img[src*="Certificate.jpeg"] { width: 100% !important; height: auto !important; aspect-ratio: auto !important; object-fit: contain !important; }
